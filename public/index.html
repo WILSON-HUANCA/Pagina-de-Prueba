@@ -7,10 +7,22 @@
   <style>
     body { font-family: Arial, sans-serif; text-align: center; padding: 40px; background: #f2f5f9; }
     h1 { color: #1d4ed8; }
+    body.oscuro { background: #111827; color: #f3f4f6; }
+    body.oscuro h1 { color: #93c5fd; }
+    button { padding: 8px 16px; cursor: pointer; }
   </style>
 </head>
 <body>
   <h1>PAGINA DE PRUEBA</h1>
   <p>Utilizando GitHub y Cloudflare.</p>
+  <button id="tema">Modo oscuro</button>
+
+  <script>
+    const boton = document.getElementById('tema');
+    boton.addEventListener('click', () => {
+      const oscuro = document.body.classList.toggle('oscuro');
+      boton.textContent = oscuro ? 'Modo claro' : 'Modo oscuro';
+    });
+  </script>
 </body>
 </html>
